@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "autoblock",
+  "name": "AutoBlock",
+  "version": "1.0.1",
+  "description": "Automatically raises a shield to block hostile mob attacks.",
+  "authors": [
+    "AutoBlock"
+  ],
+  "contact": {
+    "homepage": "https://github.com/autoblock",
+    "sources": "https://github.com/autoblock"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.autoblock.AutoBlockMod"
+    ]
+  },
+  "mixins": [
+    "autoblock.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20",
+    "fabric-api": "*",
+    "cloth-config": ">=11.0.0"
+  }
+}
